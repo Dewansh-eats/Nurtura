@@ -1,0 +1,181 @@
+# NURTURA 3.0 — COMPLETE FRONTEND CAPABILITIES CATALOG
+
+This document lists all implemented modules, pages, interactive controls, and states in Nurtura 3.0.
+
+---
+
+## 1. Public Experience (Marketing & Education)
+- **Home Page (`/`):**
+  - Hero headline: *"Every Little Milestone Deserves Better Care."*
+  - Subtitle: *"One connected space for your baby's health, growth, daily routines and trusted pediatric care."*
+  - Interactive preview card featuring Baby Aarav Sharma with live stat pills, WHO trajectory preview, and AI insight badge.
+  - Clearly labeled illustrative prototype performance metrics.
+  - 6 comprehensive feature cards (Growth, Feeding, Sleep, Immunizations, Pediatrician Collaboration, AI Companion).
+  - 3-step workflow explanation.
+  - Dual Parent & Doctor value propositions.
+  - Realistically modeled parent testimonials with disclaimer.
+  - Interactive FAQ accordion.
+  - Conversion CTA footer.
+- **About Page (`/about`):** Philosophy, design choices (calm palette, WHO standardization), and early life focus.
+- **Features Catalog (`/features`):** Grid of all 12 platform capabilities.
+- **How It Works (`/how-it-works`):** Step-by-step guidance for new families.
+- **AI Assistant Intro (`/ai-assistant`):** Pediatric safety guardrails and prompt examples.
+- **For Parents (`/for-parents`):** Family care routine overview.
+- **For Doctors (`/for-doctors`):** Pediatric clinical workflow highlights.
+- **FAQ Knowledge Base (`/faq`):** Interactive Q&A covering accounts, WHO curves, and doctor verification.
+- **Contact Support (`/contact`):** Working feedback form with instant response state.
+
+---
+
+## 2. Authentication UI & Guardrails
+- **Login (`/login`):**
+  - Email, password, show/hide password toggle, remember-me checkbox.
+  - One-click development demo accounts for **Parent** (Sarah), **Doctor** (Dr. Sharma), and **Admin**.
+- **Register (`/register`):**
+  - Tabbed interface switching between Parent / Guardian and Doctor / Pediatrician.
+  - Doctor registration includes qualification, medical registration number, specialization, years of experience, clinic affiliation, and supporting file upload UI.
+  - Explanatory note explaining administrator accounts are backend-provisioned.
+- **Forgot Password (`/forgot-password`):** Interactive recovery email submission.
+- **Reset Password (`/reset-password`):** Password update with validation.
+- **Email Verification (`/email-verification`):** Interactive resend trigger.
+- **Doctor Verification Pending (`/doctor-verification-pending`):** Clean turnaround notification for pending practitioner credentials.
+
+---
+
+## 3. Parent / Guardian Portal (`/parent`)
+- **Dashboard Overview (`/parent`):**
+  - Warm welcome banner: *"Good morning, Sarah! Let's make today a healthy and happy day for your little one."*
+  - Active baby badge and dropdown profile switcher.
+  - 6 Key metric summary cards (Current weight, height, today's feeds, sleep hours, upcoming vaccine, next appointment).
+  - Single-tap quick action bar (Log Feed, Log Sleep, Record Diaper, Add Growth, Book Doctor).
+  - Today's chronological activity stream.
+  - Personalized upcoming reminders.
+- **My Babies (`/parent/babies`):**
+  - Profile cards for Aarav (6M) and Tara (2Y).
+  - Add new baby modal with birth weight, length, head circumference, allergies, blood type, and emergency contacts.
+  - Edit baby profile details.
+  - Active profile switcher.
+- **Health Timeline (`/parent/timeline`):**
+  - Unified chronological stream with category filter pills (All, Feeds, Sleep, Diapers, Growth, Vaccines, Appointments).
+- **Growth Tracker (`/parent/growth`):**
+  - Interactive Recharts visualization with WHO 3rd, 50th median, and 97th reference percentile curves.
+  - Historical measurement table with weight-for-age percentiles.
+  - Log measurement modal.
+- **Feeding Tracker (`/parent/feeding`):**
+  - Multimodal logging: Breastfeeding (side duration), Formula volume (ml), Expressed milk (ml).
+  - Weekly feed count bar chart.
+  - Historical feeding diary.
+- **Sleep Tracker (`/parent/sleep`):**
+  - Daytime naps vs. nighttime stretches.
+  - Total daily sleep calculation.
+  - Weekly sleep duration bar chart.
+- **Diaper Tracker (`/parent/diaper`):**
+  - Wet, dirty, and mixed counts.
+  - Color and stool consistency observations.
+- **Vaccinations (`/parent/vaccinations`):**
+  - Upcoming, completed, and pending tabs.
+  - Dose due dates, administered dates, batch numbers, and clinic records.
+  - "Mark as Given" interaction.
+  - Add custom vaccine schedule item modal.
+- **Milestones (`/parent/milestones`):**
+  - Motor, Cognitive, Communication, and Social/Emotional categories.
+  - Milestone progress meter.
+  - Interactive status toggles (`Achieved`, `Emerging`).
+- **Medication Reminders (`/parent/medications`):**
+  - Prescribed infant vitamins (Vitamin D3) and drops.
+  - Reminder times, frequency, and instructions.
+  - Clinical dosage disclaimer.
+- **Appointments (`/parent/appointments`):**
+  - Verified pediatrician profile card.
+  - Available date & time slot selection.
+  - In-person clinic vs. video tele-consultation choice.
+  - Cancel visit interaction.
+- **Messages (`/parent/messages`):**
+  - Direct clinical chat with Dr. Ananya Sharma.
+  - Real-time message bubble appending and timestamping.
+- **Nurtura AI (`/parent/ai`):**
+  - Baby context selector (Aarav Sharma loaded).
+  - 6 Clickable pediatric prompt suggestion chips.
+  - Copy response, feedback thumbs up/down, clear chat.
+  - Strict educational and emergency medical disclaimers.
+- **Medical Reports (`/parent/reports`):**
+  - Selectable reports (Full Health Summary, Growth Curve, Vaccination Record, Feeding, Sleep).
+  - Live clinical document preview with electronic signature.
+  - Browser print trigger and simulated PDF download.
+- **Family Access (`/parent/family`):**
+  - Authorized family list (David Jenkins, Eleanor Jenkins, Maria Santos).
+  - Granular permissions (Daily Activity Logging, View-Only, Limited Caregiver).
+  - Invite family member modal.
+  - Revoke access button.
+- **Notifications Center (`/parent/notifications`):**
+  - Unread count badge.
+  - Filter by category.
+  - Mark individual or all notifications read.
+- **Settings (`/parent/settings`):**
+  - Profile editing.
+  - Language toggle (English / Hindi).
+  - Color mode toggle (Light Warm / Dark Forest).
+  - Password update UI.
+  - Email notification & doctor record sharing privacy toggles.
+
+---
+
+## 4. Pediatrician / Clinical Portal (`/doctor`)
+- **Doctor Overview (`/doctor`):**
+  - Clinical sage & crisp white design.
+  - Metrics: Total authorized patients, today's appointments, pending requests, follow-ups, health alerts.
+  - Patient search bar.
+  - Patient cards with quick SOAP note shortcut.
+- **Patient Cohort (`/doctor/patients`):** Detailed patient cards with growth metrics, allergies, next visits, and parent contact.
+- **Clinical SOAP Notes (`/doctor/clinical-notes`):**
+  - Structured editor with dedicated fields:
+    - **S:** Subjective
+    - **O:** Objective
+    - **A:** Assessment
+    - **P:** Plan
+  - Electronically signed encounter records archive.
+- **Prescription Builder (`/doctor/prescriptions`):**
+  - Multi-item pediatric prescription form.
+  - Medicine name, formulation, weight-based dose, frequency, duration, and parental instructions.
+  - Clinician authorization requirement badge.
+- **Consultation Calendar (`/doctor/appointments`):**
+  - Review requested appointments.
+  - Accept appointment, decline, or mark completed.
+- **Growth Reports (`/doctor/growth-reports`):**
+  - WHO reference curves (3rd, 15th, 50th median, 85th, 97th percentiles).
+  - Patient trajectory overlay.
+- **Health Alerts (`/doctor/alerts`):**
+  - High-priority patient flags (e.g. food sensitivity observations).
+  - Direct message parent or acknowledge alert.
+- **Clinical Messages (`/doctor/messages`):** Chat with authorized parents.
+- **AI Pre-Consultation Summaries (`/doctor/ai-summaries`):**
+  - Automated longitudinal data synthesis summarizing 120+ parent logs into 4 clear sections for 10-second pre-visit prep.
+- **Profile & Credentials (`/doctor/profile`):**
+  - License registration number, hospital appointments, verified document badge.
+- **Doctor Settings (`/doctor/settings`):** Slot duration and virtual care toggles.
+
+---
+
+## 5. Administrator Management Console (`/admin`)
+- **Admin Dashboard (`/admin`):**
+  - Enterprise metrics: Total users (2,480), parents (2,190), verified doctors (185), pending verifications (14), baby profiles (2,840), appointments (4,620), active accounts, suspended accounts.
+  - Interactive Recharts area chart showing 6-month adoption velocity.
+  - Live system audit trail snippet.
+- **Doctor Verification (`/admin/verifications`):**
+  - View applicant qualification, registration number, and hospital affiliation.
+  - Approve doctor, reject application, or request additional documents.
+  - Automatically updates verified/pending metrics and generates audit logs.
+- **User Account Management (`/admin/users`):**
+  - Filter users by role (Parent, Doctor, Admin).
+  - Search by name or email.
+  - Suspend / toggle account action.
+- **Audit Logs (`/admin/audit-logs`):**
+  - Timestamp, actor, role, security action, target entity, and origin IP address.
+  - Search/filter capability.
+- **Analytics & Telemetry (`/admin/analytics`):**
+  - Daily event throughput bar chart.
+  - Infant nutritional breakdown pie chart.
+- **Support Tickets (`/admin/support`):**
+  - Review and resolve technical or clinical documentation tickets.
+- **Security Governance (`/admin/settings`):**
+  - Session timeout policies and mandatory 2FA enforcement.
