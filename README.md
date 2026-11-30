@@ -1,4 +1,37 @@
-# 🌿 NURTURA 3.0 — AI-Powered Newborn & Infant Healthcare Platform
+# Nurtura — Little care, made clearer
+
+An interactive, frontend-only demo of a baby-care workspace for parents and pediatricians. It is intentionally populated with fictional sample profiles and does not connect to a backend or store health records.
+
+**Live demo:** https://dewansh-eats.github.io/Nurtura/
+
+## Try the demo
+
+- Switch between the **Parent**, **Doctor**, and **Admin** portals using the profile menu at the bottom of the sidebar.
+- Explore the growth curve, daily care timeline, vaccine reminders, appointment view, and Nurtura AI assistant.
+- Add a daily care note or mark a reminder complete; changes are kept only in the current browser session.
+- No login is required. All names, measurements, appointments, and chart values are fictional.
+
+## Run locally
+
+```bash
+npm ci
+npm run dev
+```
+
+Create a production build with `npm run build`. GitHub Actions deploys the `main` branch to GitHub Pages.
+
+## Safety and scope
+
+This is a portfolio prototype, not a clinical product. It has no real authentication, backend, persistence, appointment delivery, or AI service. The assistant uses a fixed educational response and is not for medical advice, diagnosis, or treatment. Do not enter real personal or health information.
+
+## Project notes
+
+- `FRONTEND_FEATURES.md` and `API_INTEGRATION.md` describe the broader product concept and a possible future API.
+- The current implementation is a self-contained demo; documented features that require a backend are not connected.
+
+---
+
+## Product concept
 
 > **Tagline:** A Smarter Way to Care for Your Little One.  
 > **Architecture:** Modern React 18, TypeScript, Vite, Tailwind CSS, Recharts, and Framer Motion.  
@@ -6,7 +39,7 @@
 
 ---
 
-## 🌟 What is Nurtura 3.0?
+## What is Nurtura 3.0?
 
 Nurtura 3.0 is a specialized pediatric care platform designed to bridge the gap between newborn home routines and clinical pediatric consultations. 
 

@@ -7,7 +7,7 @@
     "dev": "vite",
     "server": "node server/src/index.js",
     "server:dev": "node --watch server/src/index.js",
-    "build": "tsc -b && vite build",
+    "build": "tsc --noEmit && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
