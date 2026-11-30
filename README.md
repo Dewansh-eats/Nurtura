@@ -2,7 +2,9 @@
 
 An interactive, frontend-only demo of a baby-care workspace for parents and pediatricians. It is intentionally populated with fictional sample profiles and does not connect to a backend or store health records.
 
-**Live demo:** https://dewansh-eats.github.io/Nurtura/
+**Demo URL:** https://dewansh-eats.github.io/Nurtura/
+
+To publish it, enable GitHub Pages once in **Settings → Pages → Build and deployment → Source: GitHub Actions**. The workflow deploys on pushes to `main`.
 
 ## Try the demo
 
